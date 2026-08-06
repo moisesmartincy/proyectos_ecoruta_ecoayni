@@ -1,0 +1,6 @@
+{
+  "name": "Control de Limpieza Urbana - GAMLP",
+  "description": "Dashboard de supervisión y toma de decisiones operativas para la recolección de residuos y puntos críticos del municipio de La Paz, en coordinación con La Paz Limpia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

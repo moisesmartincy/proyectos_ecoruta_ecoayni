@@ -1,0 +1,6 @@
+flask
+flask-cors
+pyodbc
+python-dotenv
+werkzeug
+gunicorn

@@ -1,0 +1,35 @@
+# Entornos virtuales y dependencias
+node_modules/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Builds
+frontend/dist/
+dist/
+build/
+
+# Variables de entorno
+.env
+.env.local
+.env.*
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Archivos de sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Documentos y archivos basura del hackaton (por si acaso)
+*.docx
+*.zip
+*.rar
+*.pdf
+idea propuesta*

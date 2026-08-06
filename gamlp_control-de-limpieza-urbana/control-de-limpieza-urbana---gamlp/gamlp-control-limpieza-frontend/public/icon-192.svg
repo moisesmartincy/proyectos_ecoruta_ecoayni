@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="40" fill="#2d2d2a"/>
+  <rect x="16" y="16" width="160" height="160" rx="32" fill="#5a5a40"/>
+  <text x="96" y="80" text-anchor="middle" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="#f5f5f0" letter-spacing="2">GAMLP</text>
+  <rect x="40" y="96" width="112" height="3" rx="1.5" fill="#f5f5f0" opacity="0.4"/>
+  <text x="96" y="124" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="500" fill="#8a8a70" letter-spacing="1">LA PAZ LIMPIA</text>
+</svg>
